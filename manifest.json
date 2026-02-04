@@ -1,0 +1,23 @@
+
+{
+  "short_name": "المرشد",
+  "name": "إيقونة المرشد التربوي - أ. محمد الغراوي",
+  "icons": [
+    {
+      "src": "https://picsum.photos/seed/edu1/192",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "https://picsum.photos/seed/edu1/512",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#1e293b",
+  "background_color": "#f8fafc",
+  "dir": "rtl",
+  "lang": "ar"
+}
